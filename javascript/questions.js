@@ -38,7 +38,7 @@ function RemoveNo(choices, choice, property, value){
     
 }
 function AnswerQuestion(property, value){
-   if(computerChoice[property]==value)
+   if(computerCharacter[property]==value)
      alert("Yes");
    else 
      alert("No");
@@ -60,7 +60,7 @@ ask.addEventListener("click", function(press){
     press.preventDefault();
   
     const board=document.getElementById("player_board");
-    const choices=board.querySelectorAll(".choice");
+    const characters=board.querySelectorAll(".character");
     const property=document.getElementById("property");
     
     if(property.disabled||property.value.length>0){

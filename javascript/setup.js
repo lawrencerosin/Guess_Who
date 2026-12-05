@@ -14,7 +14,7 @@ let playerBoard, computerBoard;
                     const holdPersonNum=personNum;
                     person.addEventListener("click", function(){
                        
-                       playerChoice=people[holdPersonNum];
+                       playerCharacter=people[holdPersonNum];
                          const myCharacter=document.getElementById("my_character"); 
                            myCharacter.innerHTML=person.innerHTML;
                            document.getElementById("choose").style.display="none";
